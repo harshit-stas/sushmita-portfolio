@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://sushmita-portfolio-xpcu.vercel.app/sitemap.xml
