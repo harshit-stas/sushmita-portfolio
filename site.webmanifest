@@ -1,9 +1,0 @@
-{
-  "name": "Sushmita Bishwas — Fashion Designer",
-  "short_name": "Sushmita B.",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#211a3d",
-  "theme_color": "#211a3d",
-  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
-}
